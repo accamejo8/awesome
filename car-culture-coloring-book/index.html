@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Car Culture Coloring Book</title>
+  <style>
+    :root {
+      --ink: #111;
+      --paper: #f7f4ef;
+      --rule: #d7d0c5;
+      --accent: #1f4b3a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, #fff 0, transparent 40%),
+        linear-gradient(160deg, #efe8dc 0%, var(--paper) 45%, #e7dfd2 100%);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    }
+
+    header {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 1rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    header p {
+      margin: 0;
+      max-width: 38rem;
+      line-height: 1.45;
+      font-size: 1.05rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+
+    .actions button,
+    .actions a {
+      appearance: none;
+      border: 1.5px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+      padding: 0.65rem 1rem;
+      font: inherit;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .actions button:hover,
+    .actions a:hover {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    nav {
+      max-width: 920px;
+      margin: 0 auto 1.5rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0.5rem;
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      padding: 0.35rem 0;
+      font-size: 0.92rem;
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.25rem 3rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    .page {
+      background: #fff;
+      border: 1px solid var(--rule);
+      padding: 1rem;
+    }
+
+    .page h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .page img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+    }
+
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.25rem 3rem;
+      color: #555;
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      header .actions,
+      nav,
+      footer {
+        display: none !important;
+      }
+
+      header {
+        padding: 0.5in 0.4in 0.2in;
+      }
+
+      main {
+        padding: 0;
+        gap: 0;
+        max-width: none;
+      }
+
+      .page {
+        border: 0;
+        padding: 0.35in;
+        break-after: page;
+        page-break-after: always;
+      }
+
+      .page:last-child {
+        break-after: auto;
+        page-break-after: auto;
+      }
+
+      .page h2 {
+        margin-bottom: 0.35in;
+      }
+
+      .page img {
+        max-height: 9.5in;
+        object-fit: contain;
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Car Culture</h1>
+    <p>
+      A printable coloring book built around the Grok Imagine style-lock formula:
+      thick black outlines, no shading, white grounds, car-meet energy.
+    </p>
+    <div class="actions">
+      <button type="button" onclick="window.print()">Print / Save PDF</button>
+      <a href="prompts/grok-imagine-style-lock.md">Open prompt pack</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#page-00">00 Cover</a>
+    <a href="#page-01">01 Lowrider</a>
+    <a href="#page-02">02 Burnout</a>
+    <a href="#page-03">03 Hop</a>
+    <a href="#page-04">04 Hot rod</a>
+    <a href="#page-05">05 Drift</a>
+    <a href="#page-06">06 Garage</a>
+    <a href="#page-07">07 Wheel</a>
+    <a href="#page-08">08 Cruise</a>
+    <a href="#page-09">09 Beach</a>
+    <a href="#page-10">10 Truck show</a>
+  </nav>
+
+  <main>
+    <section class="page" id="page-00">
+      <h2>00 · Cover</h2>
+      <img src="pages/00-cover.png" alt="Car Culture coloring book cover with lowrider and palm silhouettes" />
+    </section>
+    <section class="page" id="page-01">
+      <h2>01 · Lowrider Impala</h2>
+      <img src="pages/01-lowrider-impala.png" alt="Classic lowrider Impala coloring page" />
+    </section>
+    <section class="page" id="page-02">
+      <h2>02 · Muscle burnout</h2>
+      <img src="pages/02-muscle-burnout.png" alt="Muscle car burnout coloring page" />
+    </section>
+    <section class="page" id="page-03">
+      <h2>03 · Lowrider hop</h2>
+      <img src="pages/03-lowrider-hop.png" alt="Hydraulic lowrider hop coloring page" />
+    </section>
+    <section class="page" id="page-04">
+      <h2>04 · Hot rod</h2>
+      <img src="pages/04-hot-rod.png" alt="Chopped hot rod coloring page" />
+    </section>
+    <section class="page" id="page-05">
+      <h2>05 · Drift</h2>
+      <img src="pages/05-drift.png" alt="Drift car coloring page" />
+    </section>
+    <section class="page" id="page-06">
+      <h2>06 · Garage</h2>
+      <img src="pages/06-garage.png" alt="Garage workshop coloring page" />
+    </section>
+    <section class="page" id="page-07">
+      <h2>07 · Chrome wheel</h2>
+      <img src="pages/07-chrome-wheel.png" alt="Chrome wheel close-up coloring page" />
+    </section>
+    <section class="page" id="page-08">
+      <h2>08 · Night cruise</h2>
+      <img src="pages/08-night-cruise.png" alt="Night boulevard cruise coloring page" />
+    </section>
+    <section class="page" id="page-09">
+      <h2>09 · Beach convertible</h2>
+      <img src="pages/09-beach-convertible.png" alt="Beach convertible coloring page" />
+    </section>
+    <section class="page" id="page-10">
+      <h2>10 · Truck show</h2>
+      <img src="pages/10-truck-show.png" alt="Pickup truck car show coloring page" />
+    </section>
+  </main>
+
+  <footer>
+    Open this file in a browser, hit Print / Save PDF, and use letter or A4 paper.
+    Prompt templates live in <code>prompts/grok-imagine-style-lock.md</code>.
+  </footer>
+</body>
+</html>
